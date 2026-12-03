@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kolkata Home Repair | All Brand LCD LED TV Repair - Kolkata & Howrah</title>
+<style>
+*{box-sizing:border-box} body{font-family:Arial;margin:0;background:#eef4ff;color:#0a2a5e}
+header{background:#0a4aa3;color:#fff;padding:15px 20px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0}
+.logo{font-size:22px;font-weight:900;line-height:1.1}
+.hero{background:#fff;padding:30px 20px;text-align:center}
+.hero h1{font-size:30px;margin:10px 0}
+.badge{background:#e6f0ff;padding:8px 15px;border-radius:20px;display:inline-block;font-weight:bold}
+.btn{display:inline-block;background:#ff6a00;color:#fff;padding:15px 25px;border-radius:10px;text-decoration:none;font-weight:bold;margin:8px}
+.btn-green{background:#25D366}
+.btn-blue{background:#0a4aa3}
+.card{background:#fff;margin:15px;padding:22px;border-radius:15px;box-shadow:0 5px 15px #ddd}
+input,select,textarea{width:100%;padding:13px;margin:8px 0;border:1px solid #ccc;border-radius:8px;font-size:16px}
+label{font-weight:bold}
+footer{background:#0a2a5e;color:#fff;text-align:center;padding:25px}
+</style>
+</head>
+<body>
+<header><div class="logo">Kolkata<br>Home Repair</div><a style="color:#fff;text-decoration:none;font-weight:bold" href="tel:+918240320728">📞 82403 20728<br><small>24/7 Customer Care</small></a></header>
+
+<div class="hero">
+<span class="badge">✅ Trusted in All Kolkata & Howrah</span>
+<h1>All Brand LCD LED TV Repair</h1>
+<p>Professional, Fast & Reliable TV Repair At Your Doorstep</p>
+<p><b>Samsung | LG | Sony | Mi | OnePlus | TCL | Panasonic | Philips | Haier</b></p>
+<a class="btn" href="tel:+918240320728">📞 Call: 82403 20728</a>
+<a class="btn btn-green" href="https://wa.me/919007045957">💬 WhatsApp: 90070 45957</a>
+<p>⭐ 90 Days Warranty | ⭐ Same Day Service | ⭐ Genuine Parts</p>
+</div>
+
+<div class="card">
+<h2>📅 Book Your Repair Slot</h2>
+<p>Form fill korlei Booking tomar WhatsApp e chole jabe!</p>
+<form onsubmit="bookNow(event)">
+<label>Your Name</label><input id="name" placeholder="Enter Your Name" required>
+<label>Your Phone</label><input id="phone" placeholder="Enter Mobile Number" required>
+<label>TV Brand</label>
+<select id="brand"><option>Samsung</option><option>LG</option><option>Sony</option><option>Mi / Xiaomi</option><option>OnePlus</option><option>TCL</option><option>Panasonic</option><option>Other</option></select>
+<label>Problem</label>
+<select id="prob"><option>No Display / Black Screen</option><option>Sound Problem</option><option>Backlight Problem</option><option>Software / WiFi Problem</option><option>Panel Repair</option><option>Installation</option></select>
+<label>Your Area</label>
+<select id="area"><option>Kolkata - North</option><option>Kolkata - South</option><option>Kolkata - Central</option><option>Salt Lake</option><option>New Town</option><option>Dum Dum</option><option>Behala</option><option>Howrah</option><option>Barrackpore</option></select>
+<label>Preferred Date</label><input id="date" type="date" required>
+<label>Preferred Time Slot</label>
+<select id="slot"><option>09:00 AM - 11:00 AM</option><option>11:00 AM - 01:00 PM</option><option>01:00 PM - 03:00 PM</option><option>03:00 PM - 05:00 PM</option><option>05:00 PM - 07:00 PM</option></select>
+<button class="btn btn-blue" style="width:100%;border:none;cursor:pointer" type="submit">Confirm Booking on WhatsApp</button>
+</form>
+</div>
+
+<div class="card"><h2>Why Choose Kolkata Home Repair?</h2>
+<p>✅ Certified Technicians<br>✅ 90 Days Service Warranty<br>✅ Transparent Price - Agei Dam Janiye Deoa Hoy<br>✅ All Kolkata & Howrah Coverage<br>✅ 24/7 Customer Support</p></div>
+
+<div class="card"><h2>Service Areas</h2><p>All Kolkata - Salt Lake, New Town, Dum Dum, Ballygunge, Behala, Gariahat, Barrackpore<br>All Howrah - Shibpur, Howrah Maidan, Liluah, Belur, Bally</p></div>
+
+<footer><b>Kolkata Home Repair</b><br>Customer Care: 82403 20728 | WhatsApp: 90070 45957<br>All Brand LCD LED TV Repair | Kolkata & Howrah</footer>
+
+<script>
+function bookNow(e){e.preventDefault();
+let msg = "New TV Repair Booking%0AName: "+document.getElementById('name').value+"%0APhone: "+document.getElementById('phone').value+"%0ABrand: "+document.getElementById('brand').value+"%0AProblem: "+document.getElementById('prob').value+"%0AArea: "+document.getElementById('area').value+"%0ADate: "+document.getElementById('date').value+"%0ASlot: "+document.getElementById('slot').value;
+window.open("https://wa.me/919007045957?text="+msg,"_blank");
+}
+</script>
+</body>
+</html>
